@@ -1,0 +1,2 @@
+# cjspack
+Simple CommonJS bundler
