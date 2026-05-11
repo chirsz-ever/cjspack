@@ -1,0 +1,11 @@
+{
+  "name": "cjspack",
+  "version": "0.1.0",
+  "description": "bundle commonjs files to single file",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "chirsz-ever",
+  "license": "BSL-1.0"
+}
